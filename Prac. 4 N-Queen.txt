@@ -1,0 +1,39 @@
+pratical 4:
+
+N = 4
+board = [[0]*N for _ in range(N)]
+
+def safe(r, c):
+    for i in range(r):
+        if board[i][c]:
+            return False
+
+    i, j = r-1, c-1
+    while i >= 0 and j >= 0:
+        if board[i][j]:
+            return False
+        i -= 1
+        j -= 1
+
+    i, j = r-1, c+1
+    while i >= 0 and j < N:
+        if board[i][j]:
+            return False
+        i -= 1
+        j += 1
+
+    return True
+
+def solve(r):
+    if r == N:
+        for row in board:
+            print(row)
+        return
+
+    for c in range(N):
+        if safe(r, c):
+            board[r][c] = 1
+            solve(r+1)
+            board[r][c] = 0
+
+solve(0)

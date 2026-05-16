@@ -1,0 +1,52 @@
+Pratical 2:
+
+graph = {
+    'A': [('B',1), ('C',2)],
+    'B': [('D',3)],
+    'C': [('D',1)],
+    'D': []
+}
+
+h = {
+    'A': 3,
+    'B': 2,
+    'C': 1,
+    'D': 0
+}
+
+open = ['A']
+
+g = {'A':0}
+
+parent = {'A':'A'}
+
+while open:
+
+    n = min(open, key=lambda x: g[x] + h[x])
+
+    if n == 'D':
+
+        path = []
+
+        while parent[n] != n:
+            path.append(n)
+            n = parent[n]
+
+        path.append('A')
+
+        print("Path:", path[::-1])
+        break
+
+    open.remove(n)
+
+    for m, cost in graph[n]:
+
+        new_cost = g[n] + cost
+
+        if m not in g or new_cost < g[m]:
+
+            g[m] = new_cost
+            parent[m] = n
+
+            if m not in open:
+                open.append(m)

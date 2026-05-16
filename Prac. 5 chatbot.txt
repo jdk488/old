@@ -1,0 +1,26 @@
+pratical 5:
+def chatbot():
+    print("Welcome to the AI Assistance")
+    print("If you want to exit please type 'exit'")
+
+    while True:
+        msg = input("You: ").lower()
+        print(msg)
+
+        if "exit" in msg:
+            print("Thank You for chatting with me :)")
+            break
+
+        elif 'hi' in msg or 'hello' in msg:
+            print("Bot: Hello, how are you? I hope you are fine. How can I help you?")
+
+        elif 'help' in msg or 'help me' in msg:
+            print("Bot: How can I help you?")
+
+        elif 'price' in msg or 'cost' in msg:
+            print("Bot: Price: 10000000")
+
+        else:
+            print("Bot: Sorry, I can't help you with that request")
+
+chatbot()

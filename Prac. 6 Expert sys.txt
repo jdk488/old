@@ -1,0 +1,139 @@
+pratical 6:
+
+def knowledge():
+    return {
+        "attendance": "Excellent Employee",
+        "punctual": "Needs Discipline",
+        "teamwork": "Good Team Player",
+        "targets": "Eligible for Promotion"
+    }
+
+def questions_List():
+    return {
+        "attendance": "Is employee attendance above 90%?",
+        "punctual": "Does employee come late regularly?",
+        "teamwork": "Does employee work well in team?",
+        "targets": "Has employee completed targets?"
+    }
+
+def ask(q):
+    a = input(q + " (yes/no): ").lower()
+    return a == "yes"
+
+def employee_system():
+    know = knowledge()
+    questions = questions_List()
+    answers = {}
+
+    for k, q in questions.items():
+        answers[k] = ask(q)
+
+    print("\nEmployee Evaluation Result:\n")
+
+    for k in know:
+        if answers[k]:
+            print(know[k])
+
+employee_system()	
+
+
+# ================= HOSPITAL AND MEDICAL FACILITIES =================
+
+def knowledge():
+    return {
+        "fever":"Possible Malaria",
+        "cough":"Possible Covid-19",
+        "headache":"Possible Migraine"
+    }
+
+def questions_List():
+    return {
+        "fever":"Do you have fever?",
+        "cough":"Do you have cough?",
+        "headache":"Do you have headache?"
+    }
+
+
+# ================= HELP DESK MANAGEMENT =================
+
+def knowledge():
+    return {
+        "internet":"Restart Router",
+        "slow":"Close Background Apps",
+        "printer":"Check Printer Connection"
+    }
+
+def questions_List():
+    return {
+        "internet":"Is internet not working?",
+        "slow":"Is system slow?",
+        "printer":"Is printer not responding?"
+    }
+
+
+# ================= EMPLOYEE PERFORMANCE EVALUATION =================
+
+def knowledge():
+    return {
+        "attendance":"Excellent Employee",
+        "teamwork":"Good Team Player",
+        "targets":"Eligible for Promotion"
+    }
+
+def questions_List():
+    return {
+        "attendance":"Is attendance above 90%?",
+        "teamwork":"Does employee work well in team?",
+        "targets":"Has employee completed targets?"
+    }
+
+
+# ================= STOCK MARKET TRADING =================
+
+def knowledge():
+    return {
+        "profit":"Buy Shares",
+        "loss":"Sell Shares",
+        "stable":"Safe Investment"
+    }
+
+def questions_List():
+    return {
+        "profit":"Is company profit increasing?",
+        "loss":"Is market falling?",
+        "stable":"Is market stable?"
+    }
+
+
+# ================= AIRLINE SCHEDULING AND CARGO =================
+
+def knowledge():
+    return {
+        "weather":"Flight Delayed",
+        "cargo":"Extra Cargo Handling Needed",
+        "fuel":"Refueling Required"
+    }
+
+def questions_List():
+    return {
+        "weather":"Is weather bad?",
+        "cargo":"Is cargo load high?",
+        "fuel":"Is fuel level low?"
+    }
+
+
+# ================= INFORMATION MANAGEMENT SYSTEM =================
+
+def knowledge():
+    return {
+        "storage":"Delete Unused Files",
+        "backup":"Create Backup",
+        "security":"Enable Security Protection"
+    }
+
+def questions_List():
+    return {
+        "storage":"Is storage full?",
+        "backup":"Is backup missing?",
+        "security":"Is unauthorized access detected?"
+    },
